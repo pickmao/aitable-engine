@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "version": "tablespec.v2",
+    "name": "月度收支表",
+    "description": "记录每月收入和支出",
+    "locale": "zh-CN"
+  },
+  "columns": [
+    {
+      "id": "col_001",
+      "key": "item",
+      "title": "项目",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "col_002",
+      "key": "income",
+      "title": "收入",
+      "type": "number",
+      "format": { "decimals": 2 }
+    },
+    {
+      "id": "col_003",
+      "key": "expense",
+      "title": "支出",
+      "type": "number",
+      "format": { "decimals": 2 }
+    },
+    {
+      "id": "col_004",
+      "key": "balance",
+      "title": "结余",
+      "type": "formula",
+      "expr": "income - expense",
+      "result_type": "number",
+      "format": { "decimals": 2 }
+    }
+  ],
+  "columnOrder": ["col_001", "col_002", "col_003", "col_004"],
+  "rows": [
+    {
+      "id": "row_001",
+      "cells": {
+        "item": "工资",
+        "income": 10000,
+        "expense": 0
+      }
+    },
+    {
+      "id": "row_002",
+      "cells": {
+        "item": "房租",
+        "income": 0,
+        "expense": 3000
+      }
+    },
+    {
+      "id": "row_003",
+      "cells": {
+        "item": "餐饮",
+        "income": 0,
+        "expense": 1500
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "key": "total_income",
+      "title": "总收入",
+      "type": "sum",
+      "field": "income"
+    },
+    {
+      "key": "total_expense",
+      "title": "总支出",
+      "type": "sum",
+      "field": "expense"
+    }
+  ],
+  "version": 1
+}

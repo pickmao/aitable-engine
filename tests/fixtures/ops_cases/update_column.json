@@ -1,0 +1,14 @@
+{
+  "description": "update_column: 更新列属性",
+  "input_ops": [
+    {
+      "op": "update_column",
+      "target": { "by": "key", "value": "item" },
+      "required": false
+    }
+  ],
+  "expected_changes": {
+    "column_updated": { "key": "item", "required": false },
+    "version_increment": 1
+  }
+}

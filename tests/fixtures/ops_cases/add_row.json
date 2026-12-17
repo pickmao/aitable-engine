@@ -1,0 +1,17 @@
+{
+  "description": "add_row: 新增行",
+  "input_ops": [
+    {
+      "op": "add_row",
+      "cells": {
+        "item": "交通",
+        "income": 0,
+        "expense": 500
+      }
+    }
+  ],
+  "expected_changes": {
+    "row_added": { "item": "交通", "expense": 500 },
+    "version_increment": 1
+  }
+}

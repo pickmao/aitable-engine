@@ -1,0 +1,17 @@
+{
+  "description": "add_column: 新增列",
+  "input_ops": [
+    {
+      "op": "add_column",
+      "column": {
+        "key": "note",
+        "title": "备注",
+        "type": "text"
+      }
+    }
+  ],
+  "expected_changes": {
+    "column_added": { "key": "note", "title": "备注", "type": "text" },
+    "version_increment": 1
+  }
+}

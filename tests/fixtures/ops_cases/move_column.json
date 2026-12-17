@@ -1,0 +1,14 @@
+{
+  "description": "move_column: 移动列顺序",
+  "input_ops": [
+    {
+      "op": "move_column",
+      "target": { "by": "name", "value": "结余" },
+      "after": { "by": "name", "value": "项目" }
+    }
+  ],
+  "expected_changes": {
+    "column_moved": true,
+    "version_increment": 1
+  }
+}

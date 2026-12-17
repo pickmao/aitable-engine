@@ -1,0 +1,13 @@
+{
+  "description": "delete_row: 删除行",
+  "input_ops": [
+    {
+      "op": "delete_row",
+      "target": { "by": "index", "value": 2 }
+    }
+  ],
+  "expected_changes": {
+    "row_removed": { "index": 2 },
+    "version_increment": 1
+  }
+}

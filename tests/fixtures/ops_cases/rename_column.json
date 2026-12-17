@@ -1,0 +1,14 @@
+{
+  "description": "rename_column: 重命名列",
+  "input_ops": [
+    {
+      "op": "rename_column",
+      "target": { "by": "name", "value": "结余" },
+      "name": "余额"
+    }
+  ],
+  "expected_changes": {
+    "column_title_changed": { "old": "结余", "new": "余额" },
+    "version_increment": 1
+  }
+}

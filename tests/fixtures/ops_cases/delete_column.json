@@ -1,0 +1,13 @@
+{
+  "description": "delete_column: 删除列",
+  "input_ops": [
+    {
+      "op": "delete_column",
+      "target": { "by": "key", "value": "note" }
+    }
+  ],
+  "expected_changes": {
+    "column_removed": { "key": "note" },
+    "version_increment": 1
+  }
+}

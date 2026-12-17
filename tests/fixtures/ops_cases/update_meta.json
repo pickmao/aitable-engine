@@ -1,0 +1,14 @@
+{
+  "description": "update_meta: 更新表格元信息",
+  "input_ops": [
+    {
+      "op": "update_meta",
+      "name": "个人收支记录表",
+      "description": "记录个人每月收支明细"
+    }
+  ],
+  "expected_changes": {
+    "meta_updated": { "name": "个人收支记录表", "description": "记录个人每月收支明细" },
+    "version_increment": 1
+  }
+}

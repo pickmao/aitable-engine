@@ -1,0 +1,15 @@
+{
+  "description": "set_column_type: 修改列类型",
+  "input_ops": [
+    {
+      "op": "set_column_type",
+      "target": { "by": "key", "value": "income" },
+      "type": "number",
+      "format": { "decimals": 0 }
+    }
+  ],
+  "expected_changes": {
+    "column_type_changed": { "key": "income", "new_format": { "decimals": 0 } },
+    "version_increment": 1
+  }
+}
