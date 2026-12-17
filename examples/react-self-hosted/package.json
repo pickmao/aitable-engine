@@ -1,0 +1,14 @@
+{
+  "name": "@aitable/example-self-hosted",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": { "build": "vite build", "start": "node server.mjs" },
+  "dependencies": {
+    "@aitable/react": "0.1.0",
+    "@aitable/client": "0.1.0",
+    "@aitable/agent-tools": "0.1.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  }
+}

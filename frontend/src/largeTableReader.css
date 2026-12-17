@@ -1,0 +1,27 @@
+.large-reader { width:min(94vw,1280px); max-height:92vh; padding:18px; border:1px solid #d9e1ec; border-radius:14px; color:#213455; background:white; font:14px/1.4 system-ui; }
+.large-reader::backdrop { background:#13254370; }
+.large-reader header,.large-reader footer,.large-reader form { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+.large-reader header strong,.large-reader small { margin-right:auto; }
+.large-reader footer { margin-top:12px; }
+.large-reader button,.large-reader input { border:1px solid #cbd6e3; color:inherit; border-radius:6px; padding:6px 10px; background:#fff; }
+.large-reader button:hover:not(:disabled) { background:#e8efff; cursor:pointer; }
+.large-reader input { width:98px; }
+.large-reader button:disabled { opacity:.45; }
+.large-reader-scroll { max-height:60vh; overflow:auto; margin-top:14px; border:1px solid #dde4ec; }
+.large-reader table { width:100%; border-spacing:0; text-align:left; }
+.large-reader th,.large-reader td { padding:7px 10px; border-bottom:1px solid #e6ebf1; max-width:260px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.large-reader th { background:#f1f5fa; position:sticky; }
+.large-reader thead th { top:0; z-index:1; }
+.large-reader tbody th { left:0; }
+.large-reader tr:hover td { background:#f6faff; }
+
+.large-reader fieldset { border:0; min-width:0; padding:0; margin:0; }
+.large-reader .reader-value { display:block; width:100%; text-align:left; background:transparent; border:0; padding:3px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.large-reader .reader-edit { padding:10px; margin-top:10px; border-radius:8px; background:#eff6ff; }
+.large-reader .reader-edit input { width:min(320px,100%); }
+.large-reader .reader-edit span { max-height:120px; overflow:auto; white-space:pre-wrap; overflow-wrap:anywhere; }
+.large-reader .reader-edit ins { color:#047857; }
+.large-reader .reader-edit del { color:#b91c1c; }
+.large-reader .reader-edit button[type=submit], .large-reader .reader-edit button:first-of-type { background:#1d4ed8; color:white; }
+.large-import { width:min(520px,90vw); }
+.large-import input[type=file] { width:min(320px,100%); }

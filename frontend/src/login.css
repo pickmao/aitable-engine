@@ -1,0 +1,22 @@
+.local-login {
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  padding: 20px;
+}
+.local-login form {
+  display: grid;
+  gap: 14px;
+  padding: clamp(20px, 5vw, 40px);
+  width: min(100%, 420px);
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 10px 35px #22355510;
+}
+.local-login strong { color: #1753b8; font-size: 20px; }
+.local-login h1 { margin: 0; font-size: 24px; }
+.local-login label { display: grid; gap: 5px; font-weight: 600; font-size: 14px; }
+.local-login input { padding: 11px; width: 100%; border: 1px solid #b8c4d4; border-radius: 8px; }
+.local-login p { margin: 0; color: #455367; font-size: 14px; }
+.local-login [role=alert] { color: #9f2234; }
+.local-login .secondary { background: white; color: #1753b8; border-color: #d6dfed; }

@@ -1,0 +1,80 @@
+.aitable-host, .aitable-root, .aitable-surface {
+  box-sizing: border-box; color: var(--aitable-color, #172b4d); background: var(--aitable-background, #fff);
+  font: 14px/1.45 "Aptos", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.aitable-host *, .aitable-root *, .aitable-surface * { box-sizing: border-box; }
+.aitable-host { position: relative; display: flex; flex-direction: column; width: 100%; min-width: 0; min-height: 300px; overflow: hidden; border: 1px solid var(--aitable-border, #e2e8f0); container-type: inline-size; container-name: aitable; }
+.aitable-host :is(button,input,textarea,select), .aitable-surface :is(button,input,textarea,select) { font: inherit; color: inherit; }
+.aitable-host button, .aitable-surface button { display: inline-flex; align-items: center; justify-content: center; gap: 5px; margin: 0; min-width: 0; border: 1px solid #dbe3ed; border-radius: 6px; padding: 6px 10px; color: #334155; background: #fff; box-shadow: none; cursor: pointer; line-height: 1.4; }
+.aitable-host button:hover:not(:disabled), .aitable-surface button:hover:not(:disabled) { color: #1d4ed8; background: #eff6ff; border-color: #bfdbfe; }
+.aitable-host button:disabled, .aitable-surface button:disabled { opacity: .5; cursor: default; }
+.aitable-host :focus-visible, .aitable-surface :focus-visible { outline: 2px solid var(--aitable-accent, #2563eb); outline-offset: 2px; }
+.aitable-host :is(input,select,textarea), .aitable-surface :is(input,select,textarea) { min-width: 0; padding: 6px 8px; border: 1px solid #cbd7e6; border-radius: 5px; color: var(--aitable-color, #172b4d); background: var(--aitable-background, #fff); box-shadow: none; }
+.aitable-host p, .aitable-surface p { margin: 8px 0; }
+.aitable-host h3, .aitable-surface h3 { font: inherit; font-weight: 600; margin: 0 0 8px; }
+.aitable-host .workbench-icon, .aitable-surface .workbench-icon { display: inline-block; width: 16px; height: 16px; flex: 0 0 16px; vertical-align: middle; }
+.aitable-host .aitable-appbar { display: flex; align-items: center; flex: 0 0 57px; min-height: 57px; gap: 12px; padding: 8px 16px; border-bottom: 1px solid var(--aitable-border, #e2e8f0); background: #fff; }
+.aitable-host .aitable-app-title { flex: 0 0 auto; font-size: 16px; font-weight: 600; color: #0f172a; }
+.aitable-host .aitable-app-actions { display: flex; align-items: center; min-width: 0; margin-left: auto; gap: 8px; }
+.aitable-host .aitable-app-actions > button { padding: 7px 10px; background: #f1f5f9; }
+.aitable-host .aitable-workspace-label { display: flex; align-items: center; gap: 12px; padding: 6px 10px; border-radius: 6px; background: #f8fafc; white-space: nowrap; font-weight: 600; color: #0f172a; }
+.aitable-host .aitable-workspace-label small { color: #64748b; font-size: 11px; font-weight: 400; }
+.aitable-host .aitable-workspace { position: relative; display: flex; flex: 1; min-height: 0; min-width: 0; overflow: hidden; }
+.aitable-host .aitable-root { display: flex; flex-direction: column; flex: 1; min-width: 0; min-height: 0; overflow: hidden; }
+.aitable-root .aitable-body { position: relative; display: flex; flex: 1; min-height: 0; min-width: 0; overflow: hidden; }
+.aitable-root .aitable-agent-container { display: contents; }
+.aitable-root .aitable-agent-container[hidden] { display: none; }
+.aitable-root .aitable-main { display: flex; flex: 1; flex-direction: column; min-height: 0; min-width: 0; overflow: hidden; }
+.aitable-root .aitable-open-tabs { display: flex; align-items: end; flex-shrink: 0; min-height: 44px; gap: 4px; padding: 8px 12px 0; overflow-x: auto; background: #f8fafc; border-bottom: 1px solid var(--aitable-border, #e2e8f0); }
+.aitable-root .aitable-open-tabs > div { display: flex; flex: 0 0 auto; max-width: 220px; border: 1px solid transparent; border-bottom: 0; border-radius: 6px 6px 0 0; }
+.aitable-root .aitable-open-tabs > .active { background: #fff; border-color: #dbe3ed; box-shadow: inset 0 2px var(--aitable-accent, #2563eb); }
+.aitable-root .aitable-open-tabs button { padding: 9px; border: 0; border-radius: 0; background: transparent; color: #64748b; font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.aitable-root .aitable-open-tabs .active button { color: #1d4ed8; }
+.aitable-root .aitable-open-tabs button[aria-selected] { display: block; text-align: left; }
+.aitable-root .aitable-toolbar { display: flex; align-items: center; justify-content: flex-start; flex-shrink: 0; min-height: 44px; gap: 6px; padding: 6px 14px; border-bottom: 1px solid var(--aitable-border, #e2e8f0); overflow-x: auto; white-space: nowrap; }
+.aitable-root .aitable-toolbar > button { flex-shrink: 0; padding: 5px 8px; border-radius: 6px; font-size: 11px; }
+.aitable-root .aitable-table-summary { margin-right: auto; color: #7187a4; font-size: 11px; }
+.aitable-root .aitable-pagination { display: flex; align-items: center; justify-content: space-between; flex-shrink: 0; gap: 8px; padding: 6px 12px; border-top: 1px solid var(--aitable-border, #e2e8f0); font-size: 12px; }
+.aitable-root .aitable-pagination button { padding: 4px 8px; }
+.aitable-screen-reader { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0,0,0,0) !important; white-space: nowrap !important; border: 0 !important; }
+.aitable-root .aitable-error, .aitable-surface .aitable-error { margin: 8px 12px; padding: 8px 10px; color: #991b1b; background: #fff1f2; border: 1px solid #fecdd3; border-radius: 5px; overflow-wrap: anywhere; font-size: 12px; }
+.aitable-root .aitable-notice { margin: 0; padding: 8px 12px; border-bottom: 1px solid #fde68a; background: #fffbeb; font-size: 12px; }
+.aitable-root .aitable-notice button { margin-left: 8px; }
+.aitable-root .aitable-preview, .aitable-root .aitable-history { flex: 0 1 auto; min-height: 90px; max-height: 42%; overflow: auto; margin: 0; padding: 12px 16px; border: 0; border-top: 1px solid var(--aitable-border, #e2e8f0); background: #fff; }
+.aitable-surface .aitable-panel-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.aitable-surface .aitable-panel-heading h3 { margin: 0; }
+.aitable-surface .aitable-diff-scroll { max-height: 180px; overflow: auto; margin: 8px 0; }
+.aitable-surface .aitable-diff { border-collapse: separate; border-spacing: 0; width: 100%; text-align: left; font-size: 12px; }
+.aitable-surface .aitable-diff :is(th,td) { padding: 6px 10px; border-right: 1px solid var(--aitable-border, #e2e8f0); border-bottom: 1px solid var(--aitable-border, #e2e8f0); vertical-align: top; white-space: pre-wrap; overflow-wrap: anywhere; }
+.aitable-surface .aitable-diff th { position: sticky; top: 0; background: #f8fafc; font-weight: 600; }
+.aitable-surface .aitable-primary { color: #fff; background: var(--aitable-accent, #2563eb); border-color: var(--aitable-accent, #2563eb); }
+.aitable-surface .aitable-primary:hover:not(:disabled) { color: #fff; background: #1d4ed8; }
+.aitable-surface .aitable-history ol { padding-left: 20px; }
+.aitable-surface .aitable-history li { padding: 6px 0; }
+.aitable-root .aitable-excel-dialog { flex-shrink: 0; max-height: 60%; overflow: auto; margin: 0; padding: 14px 16px; border-bottom: 1px solid var(--aitable-border, #e2e8f0); background: #fff; }
+.aitable-surface .aitable-excel-preview { overflow: auto; max-height: 200px; }
+.aitable-surface .aitable-excel-dialog label { display: flex; align-items: center; gap: 8px; margin: 8px 0; }
+.aitable-host .aitable-modal-backdrop { position: absolute; z-index: 150; inset: 0; display: flex; align-items: center; justify-content: center; padding: 16px; background: #0f172a55; }
+.aitable-host .aitable-create-dialog { width: min(420px, 100%); padding: 24px; background: #fff; border: 1px solid #dbe3ed; border-radius: 10px; box-shadow: 0 16px 40px #0f172a22; }
+.aitable-host .aitable-create-dialog h2 { margin: 0 0 20px; font-size: 18px; }
+.aitable-host .aitable-create-dialog label { display: grid; gap: 8px; font-size: 13px; }
+.aitable-host .aitable-create-dialog input { width: 100%; }
+.aitable-host .aitable-dialog-actions { display: flex; gap: 8px; justify-content: flex-end; margin-top: 20px; }
+@media (max-width: 1279px) { .aitable-root .aitable-agent { position: absolute; inset: 0 0 0 auto; z-index: 60; width: min(360px,100%); box-shadow: -10px 0 30px #0f172a18; } }
+@container aitable (max-width: 1279px) { .aitable-root .aitable-agent { position: absolute; inset: 0 0 0 auto; z-index: 60; width: min(360px,100%); height: 100%; max-height: none; min-height: 0; box-shadow: -10px 0 30px #0f172a18; } }
+@container aitable (max-width: 640px) {
+  .aitable-host .aitable-appbar { padding: 8px 10px; gap: 6px; }
+  .aitable-host .aitable-app-title { font-size: 13px; }
+  .aitable-host .aitable-app-actions { gap: 5px; }
+  .aitable-host .aitable-workspace-label { display: none; }
+}
+@media (max-width: 640px) {
+  .aitable-host .aitable-appbar { padding: 8px 10px; gap: 6px; }
+  .aitable-host .aitable-app-title { font-size: 13px; }
+  .aitable-host .aitable-app-actions { gap: 5px; }
+  .aitable-host .aitable-workspace-label { display: none; }
+  .aitable-root .aitable-toolbar { padding: 5px 8px; }
+  .aitable-root .aitable-preview, .aitable-root .aitable-history { max-height: 50%; padding: 10px; }
+}
+@media (prefers-reduced-motion: reduce) { .aitable-host *, .aitable-surface * { scroll-behavior: auto; transition: none; } }
+@media (forced-colors: active) { .aitable-root [aria-selected=true] { outline-color: Highlight; } }

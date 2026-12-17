@@ -1,0 +1,15 @@
+*
+!requirements.txt
+!app/
+!app/**/*.py
+!community.py
+!frontend/
+frontend/*
+!frontend/package*.json
+!frontend/src/
+!frontend/public/
+!frontend/index.html
+!frontend/vite.config.*
+**/__pycache__/
+**/.env*
+!requirements-community.txt

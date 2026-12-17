@@ -1,0 +1,17 @@
+{
+  "name": "@aitable/client",
+  "version": "0.1.0",
+  "description": "Instance-scoped HTTP client for customer-hosted AITable engines and agents",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": { ".": { "types": "./src/index.d.ts", "import": "./src/index.js", "default": "./src/index.js" } },
+  "files": ["src", "README.md", "LICENSE", "NOTICE"],
+  "sideEffects": false,
+  "license": "AGPL-3.0-only",
+  "repository": { "type": "git", "url": "git+https://github.com/pickmao/aitable-engine.git", "directory": "packages/client" },
+  "homepage": "https://github.com/pickmao/aitable-engine/tree/main/packages/client#readme",
+  "bugs": { "url": "https://github.com/pickmao/aitable-engine/issues" },
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/*.test.mjs" }
+}

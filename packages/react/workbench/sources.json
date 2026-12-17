@@ -1,0 +1,38 @@
+{
+  "generator": "scripts/sync-workbench.mjs",
+  "adaptations": [
+    "Accept explicit staged proposal results without claiming a committed write",
+    "Clear staged status when a new snapshot arrives",
+    "Reuse strict number parsing for bulk edits",
+    "Bind existing chart type label helper",
+    "Scope original grid styles to npm component ancestors"
+  ],
+  "sources": {
+    "frontend/src/excelCellPresentation.jsx": "bae7b747299ab4eb7994d1c7f651253c4458d2bce5c89efa7fa7da93347f66a7",
+    "frontend/src/excelGridData.jsx": "f322700c1893fe64ab9ffd1a86a1c9a4b80c7dc3d155ed0fdf9ccea2fd6be50a",
+    "frontend/src/excelGridStyle.js": "abd9c0950f8d2a52c2e635fbb0722d1865cb25d269af5de5b6e7f9cd96428899",
+    "frontend/src/excelMergeLookup.js": "5aa4a4805640a69adee9812d329fd0198c3efc5a26c6167d46a486fde8d7cd34",
+    "frontend/src/excelTableModel.js": "559654e5ea85a22f44dc9f31e3980428d12e62a5b1ca9df3cdb76b23aca8ab59",
+    "frontend/src/excelValidation.js": "324da95e0acc2ed871d0baa7b58406f26bc834d9cd23d31a08c31a6d2a051d23",
+    "frontend/src/gridAutoFit.js": "5a8ab4ac1e4017b5b0997733bde4072dca27d6170b52a193255decac0c4a4443",
+    "frontend/src/gridEditing.js": "2ccfa8ca890de06f28cf5ddb1c127748e0f5beb91eed188c479654257d494f3d",
+    "frontend/src/GridEditToolbar.jsx": "a911acb50050303aba5ed25c3a77cf216823d83348f48ee3d7561ad3d391dc0c",
+    "frontend/src/gridFill.js": "1dbf8f68ebfffc20d9850ebed6a48956754e43322131c2d82fe5c33857ebad5e",
+    "frontend/src/gridMerge.js": "657acb1f3dc2524b87dec819314c94ba2dbab2cdd04684859bab4c8a4a220421",
+    "frontend/src/GridNameBox.jsx": "51a9f12d7df88f18ad607fa1d0e19e835038e227cdfc0c9e46ac37e3cf4f89ea",
+    "frontend/src/gridNavigation.js": "069e5f173f813b93ed74f1b499c1965a4a2702bf80e6f6395d75fe532d6e0b8d",
+    "frontend/src/gridResize.js": "d57928d2a852a9b1d2ee36ddcbb4d13111f37ea7e615fdfcd9f4a6bad8ec469e",
+    "frontend/src/GridResizeHandle.jsx": "de461f0f670d9a96d21cf33fc92be8743397329a85d57ed579a0994698b49c05",
+    "frontend/src/humanHistory.js": "b758dfc4e96c5b0be9a76c4ee1ff11f06e5300596a4d6d8f0e92dec8bd07634c",
+    "frontend/src/personalFreeze.js": "28b2767d3828716492386e6efabc20d9f96307068112574b1a20325848a3dea0",
+    "frontend/src/selectionStatistics.js": "6f952817768ff8ed8d8fd7b37639026534611e542e8c856c4ca61bcc11ca8fcf",
+    "frontend/src/SelectionStatusBar.jsx": "3018c41c3e50a3b314b04ea35caeefc5b1f7acd11d01cb52ca5704b292d7d26a",
+    "frontend/src/styles.css": "2f5ff1cb480d2313def06f26acf98f80bb62a96d1c4def6260d1dec4e3d31b14",
+    "frontend/src/tableInteraction.js": "cff458ab0c6f27f70eab90df0c249f995c2d0ce23dd22b07a8d0914fd0912376",
+    "frontend/src/useGridEditing.js": "cc00ed1b387035a6c716a2ded8a6537cfc361dd36a716ef7bd9abf8279544180",
+    "frontend/src/useGridFill.js": "838a2a8a435c20ac5150d4c90a015c39ae550b6930fd9843c22c93026b808d6b",
+    "frontend/src/userWorkspace.css": "80fdeb9a9358742cecd7effbc536e600b15219eeecc5b2b85ecec1aa9fb3dc28",
+    "frontend/src/WorkbenchIcon.jsx": "413d84848d303eb8378b86547a65f4eec5e364dc6c956a1643e8d9438c5e8b1c",
+    "packages/react/values.js": "d12148f47f2478c9735cd527f700344ab7d76c0d4854cc2714328c478d8daedf"
+  }
+}

@@ -1,0 +1,20 @@
+# Direct dependencies match the verified backend environment.
+# The legacy application imports LangChain 0.3 interfaces at startup even when
+# its hosted Agent is disabled. Do not resolve these to a different major line.
+fastapi==0.138.0
+httpx==0.28.1
+uvicorn[standard]==0.49.0
+mcp==2.0.0
+langchain==0.3.30
+langchain-openai==0.3.35
+langchain-core==0.3.86
+python-dotenv==1.2.2
+openpyxl==3.1.5
+PyJWT==2.13.0
+python-multipart==0.0.32
+psycopg2-binary==2.9.12
+starlette==1.3.1
+pydantic==2.12.5
+langsmith==0.10.1
+openai==2.44.0
+sse-starlette==3.4.8

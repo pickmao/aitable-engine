@@ -1,0 +1,23 @@
+{
+  "name": "@aitable/react",
+  "version": "0.1.0",
+  "description": "Native React tables for a customer-hosted AITable engine and Agent",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "repository": { "type": "git", "url": "git+https://github.com/pickmao/aitable-engine.git", "directory": "packages/react" },
+  "homepage": "https://github.com/pickmao/aitable-engine/tree/main/packages/react#readme",
+  "bugs": { "url": "https://github.com/pickmao/aitable-engine/issues" },
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": { "types": "./index.d.ts", "import": "./index.js" },
+    "./styles.css": "./styles.css"
+  },
+  "files": ["index.js", "index.d.ts", "GridWorkbench.js", "TableNavigation.js", "ExcelDialog.js", "CreateTableDialog.js", "AgentPanel.js", "values.js", "styles.css", "base.css", "navigation.css", "agent.css", "grid.css", "workbench/index.js", "workbench/index.js.map", "workbench/workbench.css", "workbench/sources.json", "README.md", "LICENSE", "NOTICE"],
+  "sideEffects": ["./styles.css", "./base.css", "./navigation.css", "./agent.css", "./grid.css", "./workbench/workbench.css"],
+  "scripts": { "test": "node --test test/*.test.mjs workbench/*.test.mjs" },
+  "dependencies": { "@aitable/client": "0.1.0" },
+  "peerDependencies": { "react": ">=19 <20", "react-dom": ">=19 <20" },
+  "devDependencies": { "jsdom": "^26.1.0", "react": "19.2.6", "react-dom": "19.2.6" },
+  "engines": { "node": ">=18" }
+}

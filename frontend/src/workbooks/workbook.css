@@ -1,0 +1,31 @@
+.wb-tabs, .wb-status, .wb-option, .wb-dialog header, .wb-dialog form {
+  display: flex; align-items: center; gap: 8px; padding: 6px 12px;
+}
+.wb-tabs, .wb-status { min-width: 0; background: #f8fafc; border-top: 1px solid #dce4ec; }
+.wb-tabs { overflow-x: auto; }
+.wb-status { flex-wrap: wrap; color: #475569; font-size: 12px; }
+.wb-status strong, .wb-dialog [role="alert"] { color: #92400e; }
+.user-shell .wb-tabs button, .user-shell .wb-tree button {
+  flex-shrink: 0; max-width: 220px; overflow: hidden; text-overflow: ellipsis;
+  white-space: nowrap; padding: 5px 10px; background: transparent; border: 0;
+  box-shadow: none; color: #334155; font-size: 13px;
+}
+.user-shell .wb-tabs .wb-inspect { background: white; border: 1px solid #cbd5e1; }
+.user-shell .wb-tree button { display: block; width: 100%; text-align: left; padding-left: 22px; }
+.user-shell :is(.wb-tabs, .wb-tree) button[aria-current="page"] { background: #dbeafe; color: #1e40af; }
+.wb-option { color: #475569; font-size: 13px; background: #eff6ff; border-radius: 8px; }
+.wb-option strong { display: block; color: #1e40af; }
+.user-shell .wb-option input { width: auto; }
+.wb-dialog { width: min(580px, 92vw); max-height: 86dvh; margin: auto; padding: 18px;
+  border: 1px solid #cbd5e1; border-radius: 14px; font-size: 14px; color: #334155; overflow-wrap: anywhere; }
+.wb-dialog::backdrop { background: rgb(15 23 42 / 42%); }
+.wb-dialog header, .wb-dialog form { justify-content: space-between; padding: 0; }
+.wb-dialog form input { flex: 1; min-width: 0; }
+.wb-dialog :is(footer,details[open] > div) { display: grid; gap: 6px; margin: 8px 0; }
+.wb-dialog details[open] > div { display: block; }
+.wb-dialog input { max-width: 100%; }
+.wb-dialog summary, .wb-tree summary { color: #334155; cursor: pointer; padding: 8px 4px; font-weight: 600; }
+.wb-dialog details { border-bottom: 1px solid #e2e8f0; }
+.wb-dialog del { color: #b91c1c; }
+.wb-dialog ins { color: #047857; }
+.wb-formula { float: left; margin-right: 4px; color: #1d4ed8; font: italic 700 14px Georgia, serif; cursor: help; }

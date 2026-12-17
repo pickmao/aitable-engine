@@ -1,0 +1,30 @@
+{
+  "name": "aitable-developer-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "examples/react-self-hosted"
+  ],
+  "scripts": {
+    "test:packages": "npm run test --workspaces --if-present",
+    "sync:workbench": "node scripts/sync-workbench.mjs",
+    "typecheck:developer": "tsc -p examples/react-self-hosted/tsconfig.json --noEmit",
+    "build:developer": "npm run build --workspace @aitable/example-self-hosted",
+    "pack:developer": "node scripts/pack-developer.mjs",
+    "dev:developer": "node examples/react-self-hosted/server.mjs",
+    "test:developer-e2e": "node scripts/test-developer-e2e.mjs",
+    "test:developer-host": "node --test scripts/test-developer-host.mjs"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "6.0.1",
+    "playwright-core": "^1.59.1",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "typescript": "^5.9.3",
+    "vite": "8.3.4"
+  }
+}

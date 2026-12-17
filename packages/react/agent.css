@@ -1,0 +1,72 @@
+.aitable-agent.aitable-surface {
+  display: flex;
+  flex: 0 0 300px;
+  flex-direction: column;
+  width: 300px;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+  border-left: 1px solid var(--aitable-border, #dbe3ef);
+  background: #f8fafc;
+}
+.aitable-agent .aitable-agent-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; padding: 15px 16px 13px; border-bottom: 1px solid #e7edf5; background: var(--aitable-background, #fff); }
+.aitable-agent .aitable-agent-header h3 { margin: 0; font-size: 17px; font-weight: 700; line-height: 1.25; }
+.aitable-agent .aitable-agent-header p { margin: 2px 0 0; color: #78869a; font-size: 11px; line-height: 1.6; }
+.aitable-agent .aitable-agent-header-actions { display: flex; align-items: center; gap: 6px; }
+.aitable-agent .aitable-agent-close { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; min-width: 24px; padding: 3px; border: 0; background: transparent; color: #64748b; }
+.aitable-agent .aitable-agent-close svg { width: 15px; height: 15px; }
+.aitable-agent .aitable-agent-badge { flex-shrink: 0; padding: 2px 8px; border: 1px solid #a7e5d3; border-radius: 999px; background: #ecfdf5; color: #047857; font-size: 11px; line-height: 1.7; }
+.aitable-agent .aitable-agent-badge.is-running { border-color: #bfdbfe; background: #eff6ff; color: #1d4ed8; }
+.aitable-agent .aitable-agent-badge.is-attention { border-color: #fde68a; background: #fffbeb; color: #92400e; }
+.aitable-agent .aitable-agent-badge.is-unavailable { border-color: #e2e8f0; background: #f1f5f9; color: #64748b; }
+.aitable-agent .aitable-agent-messages { flex: 1; min-height: 120px; overflow: auto; overscroll-behavior: contain; padding: 16px; }
+.aitable-agent .aitable-agent-message { margin: 0 0 16px; font-size: 14px; line-height: 1.55; overflow-wrap: anywhere; }
+.aitable-agent .aitable-agent-message > strong { display: block; margin-bottom: 4px; font-size: 12px; font-weight: 700; }
+.aitable-agent .aitable-agent-message p { margin: 3px 0 0; }
+.aitable-agent .aitable-agent-message-user { margin-left: 20px; padding: 10px 12px; border: 1px solid #dbeafe; border-radius: 10px 10px 2px 10px; background: #eff6ff; }
+.aitable-agent .aitable-agent-message-ai { max-width: 91%; color: #334155; }
+.aitable-agent .aitable-agent-text, .aitable-agent .aitable-agent-user-text { padding: 0; background: transparent; white-space: pre-wrap; overflow-wrap: anywhere; }
+.aitable-agent .aitable-agent-run-status { color: #64748b; font-size: 11px; }
+.aitable-agent .aitable-agent-progress { padding-left: 8px; border-left: 2px solid #93c5fd; color: #1d4ed8; }
+.aitable-agent .aitable-agent-error { margin-top: 8px; padding: 8px 10px; border: 1px solid #fecaca; border-radius: 6px; background: #fff1f2; color: #991b1b; font-size: 11px; }
+.aitable-agent .aitable-agent-error > strong { font-size: 10px; }
+.aitable-agent .aitable-agent-proposals { margin: 9px 0 0; padding: 0; list-style: none; }
+.aitable-agent .aitable-agent-proposal { margin: 8px 0 0; padding: 10px; border: 1px solid #d8e2f0; border-radius: 8px; background: #fff; }
+.aitable-agent .aitable-agent-proposal-heading { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+.aitable-agent .aitable-agent-proposal-heading > strong { font-size: 12px; }
+.aitable-agent .aitable-agent-proposal-heading > span { color: #92400e; font-size: 10px; }
+.aitable-agent .aitable-agent-proposal > p { margin: 4px 0 8px; color: #64748b; font-size: 11px; }
+.aitable-agent .aitable-agent-proposal > button { width: 100%; font-size: 11px; overflow-wrap: anywhere; }
+.aitable-agent .aitable-agent-run-actions:empty { display: none; }
+.aitable-agent .aitable-agent-run-actions > button { margin-top: 8px; padding: 4px 9px; font-size: 11px; }
+.aitable-agent .aitable-agent-unavailable { color: #64748b; font-size: 12px; }
+.aitable-agent .aitable-agent-composer { display: flex; flex: 0 0 auto; flex-direction: column; gap: 0; margin: 0 12px 12px; padding: 10px; border: 1px solid #cbd8e9; border-radius: 9px; background: var(--aitable-background, #fff); box-shadow: 0 1px 2px #0f172a05; }
+.aitable-agent .aitable-agent-context { padding: 7px 8px; border-left: 3px solid #3b82f6; border-radius: 4px; background: #eff6ff; font-size: 10px; line-height: 1.7; overflow-wrap: anywhere; }
+.aitable-agent .aitable-agent-context > strong { font-weight: 600; }
+.aitable-agent .aitable-agent-context details { margin-top: 2px; color: #64748b; }
+.aitable-agent .aitable-agent-context summary { cursor: pointer; width: fit-content; }
+.aitable-agent .aitable-agent-context details > div { margin-top: 2px; }
+.aitable-agent .aitable-agent-selection { margin: 5px 0 0; color: #64748b; font-size: 10px; }
+.aitable-agent .aitable-agent-suggestions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 8px; }
+.aitable-agent .aitable-agent-suggestions > button { max-width: 100%; padding: 8px 12px; border: 1px solid #dbe3ef; border-radius: 999px; color: #4b5e79; background: #fff; font-size: 12px; line-height: 1.5; text-align: center; }
+.aitable-agent .aitable-agent-suggestions > button:first-child { flex-basis: 100%; }
+.aitable-agent .aitable-agent-label { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.aitable-agent .aitable-agent-input { display: block; width: 100%; min-height: 88px; max-height: 240px; resize: vertical; margin: 8px 0; padding: 2px 0; border: 0; border-radius: 0; background: transparent; font: inherit; font-size: 13px; line-height: 1.7; }
+.aitable-agent .aitable-agent-input::placeholder { color: #94a3b8; }
+.aitable-agent .aitable-agent-input:focus-visible { outline: 2px solid #93c5fd; outline-offset: 2px; }
+.aitable-agent .aitable-agent-composer-footer { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.aitable-agent .aitable-agent-composer-footer > span { max-width: 160px; color: #64748b; font-size: 12px; line-height: 1.5; }
+.aitable-agent .aitable-agent-send { flex-shrink: 0; min-width: 54px; min-height: 38px; padding: 6px 11px; border-color: var(--aitable-accent, #2563eb); border-radius: 7px; background: var(--aitable-accent, #2563eb); color: #fff; font-size: 12px; font-weight: 600; }
+.aitable-agent .aitable-agent-send:hover:not(:disabled) { background: #1d4ed8; }
+.aitable-agent .aitable-agent-send:disabled { opacity: .5; cursor: default; }
+@media (max-width: 720px) {
+  .aitable-agent.aitable-surface { width: 100%; flex-basis: auto; min-height: 360px; max-height: 600px; border-top: 1px solid var(--aitable-border, #dbe3ef); border-left: 0; }
+  .aitable-agent .aitable-agent-composer-footer > span { max-width: none; }
+}
+@media (max-width: 1279px) {
+  .aitable-agent-container .aitable-agent.aitable-surface { height: 100%; min-height: 0; max-height: none; }
+}
+@media (forced-colors: active) {
+  .aitable-agent .aitable-agent-message-user, .aitable-agent .aitable-agent-context { border: 1px solid CanvasText; }
+}

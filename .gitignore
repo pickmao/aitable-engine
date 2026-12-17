@@ -7,3 +7,9 @@ __pycache__/
 *.sqlite*
 *.db
 *.log
+node_modules/
+dist/
+outputs/
+.runtime/
+data/
+*.tgz

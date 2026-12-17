@@ -1,0 +1,6 @@
+from __future__ import annotations
+
+
+MAX_EXCEL_IMPORT_BYTES = 10 * 1024 * 1024
+MAX_EXCEL_IMPORT_ROWS = 5000
+MAX_EXCEL_IMPORT_COLUMNS = 100
